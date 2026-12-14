@@ -5,5 +5,5 @@
     "workload_storage_file": "api-gateway-userdev-storage.yaml",    
     "use_generic_file" : true,    
     "environment_file" : "./env/api-gatway.env",
-    "dependency_workloads": ["postgres16"]
+    "dependency_workloads": []
 }
